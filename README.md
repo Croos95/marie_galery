@@ -35,14 +35,6 @@ lib/
 - **features/**: Cada módulo funcional tiene su propia estructura.
 - **config/**: Variables de entorno y configuraciones generales.
 
----
-
-## Configuración Inicial
-
-1. **Instalar dependencias:**
-   ```sh
-   flutter pub get
-
 ## Configuración Inicial
 
 1. **Instalar dependencias:**

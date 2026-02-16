@@ -4,14 +4,14 @@ import 'screens/forum_screen.dart';
 import 'screens/shopping_screen.dart';
 
 // Pantalla principal con navegación tabbed entre 3 secciones
-class main_screen extends StatefulWidget {
-  const main_screen({super.key});
+class MainScreen extends StatefulWidget {
+  const MainScreen({super.key});
 
   @override
-  State<main_screen> createState() => _main_screenState();
+  State<MainScreen> createState() => _MainScreenState();
 }
 
-class _main_screenState extends State<main_screen> {
+class _MainScreenState extends State<MainScreen> {
   // Variable para rastrear la pestaña seleccionada
   int _selectedIndex = 0;
 
@@ -40,11 +40,7 @@ class _main_screenState extends State<main_screen> {
         actions: [
           Padding(
             padding: const EdgeInsets.all(8.0),
-            child: Image.asset(
-              'assets/logo_Marie.png',
-              height: 40,
-              width: 40,
-            ),
+            child: Image.asset('assets/logo_Marie.png', height: 40, width: 40),
           ),
         ],
         backgroundColor: Colors.white,
@@ -65,14 +61,8 @@ class _main_screenState extends State<main_screen> {
           });
         },
         items: const [
-          BottomNavigationBarItem(
-            icon: Icon(Icons.home),
-            label: "Inicio",
-          ),
-          BottomNavigationBarItem(
-            icon: Icon(Icons.forum),
-            label: "Foro",
-          ),
+          BottomNavigationBarItem(icon: Icon(Icons.home), label: "Inicio"),
+          BottomNavigationBarItem(icon: Icon(Icons.forum), label: "Foro"),
           BottomNavigationBarItem(
             icon: Icon(Icons.shopping_cart),
             label: "Mis compras",
@@ -82,6 +72,3 @@ class _main_screenState extends State<main_screen> {
     );
   }
 }
-
-
-

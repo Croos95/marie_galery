@@ -14,28 +14,12 @@ class _HomeScreenState extends State<HomeScreen> {
     {
       "title": "Santiago Ixcuintla, Nayarit",
       "year": "2000",
-      "image": "assets/p1.png"
+      "image": "assets/p1.png",
     },
-    {
-      "title": "Rosa Morada, Nayarit",
-      "year": "2001",
-      "image": "assets/p2.png"
-    },
-    {
-      "title": "Negrita",
-      "year": "2002",
-      "image": "assets/p3.png"
-    },
-    {
-      "title": "Cuarenta",
-      "year": "2018",
-      "image": "assets/p4.png"
-    },
-    {
-      "title": "Retrato",
-      "year": "2025",
-      "image": "assets/p5.png"
-    },
+    {"title": "Rosa Morada, Nayarit", "year": "2001", "image": "assets/p2.png"},
+    {"title": "Negrita", "year": "2002", "image": "assets/p3.png"},
+    {"title": "Cuarenta", "year": "2018", "image": "assets/p4.png"},
+    {"title": "Retrato", "year": "2025", "image": "assets/p5.png"},
   ];
 
   @override
@@ -120,7 +104,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                   child: const Text("COMPRAR"),
                                 ),
                               ],
-                            )
+                            ),
                           ],
                         ),
                       ),
@@ -136,7 +120,10 @@ class _HomeScreenState extends State<HomeScreen> {
     );
   }
 
-  void _showPaintingDetails(BuildContext context, Map<String, String> painting) {
+  void _showPaintingDetails(
+    BuildContext context,
+    Map<String, String> painting,
+  ) {
     showDialog(
       context: context,
       builder: (context) {

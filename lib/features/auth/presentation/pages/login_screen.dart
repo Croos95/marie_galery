@@ -21,9 +21,7 @@ class _LoginScreenState extends State<LoginScreen> {
           setState(() => _isLoading = false);
           Navigator.pushReplacement(
             context,
-            MaterialPageRoute(
-              builder: (context) => main_screen(),
-            ),
+            MaterialPageRoute(builder: (context) => const MainScreen()),
           );
         }
       });
